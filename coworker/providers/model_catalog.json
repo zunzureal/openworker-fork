@@ -306,6 +306,27 @@
         }
       }
     },
+    "typhoon": {
+      "note": "docs.opentyphoon.ai, read 2026-12-04: typhoon-v2.5-30b-a3b-instruct (128K context, tool use) and typhoon-v2.1-12b-instruct (56K context).",
+      "models": {
+        "typhoon-v2.5-30b-a3b-instruct": {
+          "label": "Typhoon 2.5 30B · Typhoon",
+          "tools": true,
+          "vision": false,
+          "pdf": false,
+          "parallel_tool_calls": false,
+          "context": 128000
+        },
+        "typhoon-v2.1-12b-instruct": {
+          "label": "Typhoon 2.1 12B · Typhoon",
+          "tools": false,
+          "vision": false,
+          "pdf": false,
+          "parallel_tool_calls": false,
+          "context": 56000
+        }
+      }
+    },
     "deepseek": {
       "note": "api.deepseek.com/models, read 2026-11-09: two rows, deepseek-flash (the V4 Flash model; `deepseek-v4-flash` is not an id the API serves) and deepseek-v4-pro, context_window 1,048,576 and max_output_tokens 393,216 each; Flash takes image input, Pro text only.",
       "models": {

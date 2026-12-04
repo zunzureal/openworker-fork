@@ -100,7 +100,7 @@
   --check-b: #fafbfc;
   /* Headings are sans now (was a Palatino serif) — less editorial, more product. */
   --serif: var(--sans);
-  --sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --sans: "Inter", "IBM Plex Sans Thai", "Noto Sans Thai", "Leelawadee UI", Thonburi, "Segoe UI", system-ui, sans-serif; /* Thai glyphs fall through to a Thai face; Inter has none */
   --mono: "JetBrains Mono", "SF Mono", Menlo, Consolas, monospace;
   /* Type scale (OPE-126): six sizes, nothing else ships. The hiw-* Slack miniature is
      illustration artwork, exempt; glyph-only sizes (✕, marks) aren't text. */

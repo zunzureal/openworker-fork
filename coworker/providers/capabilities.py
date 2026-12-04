@@ -107,6 +107,7 @@ def capabilities_for(model: str) -> ModelCapabilities:
             "magistral",
             "solar",
             "sarvam",
+            "typhoon",
         )
     ):
         return ModelCapabilities(
