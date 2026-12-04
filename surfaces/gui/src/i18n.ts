@@ -10,10 +10,11 @@ import { initReactI18next } from "react-i18next";
 
 import en from "./locales/en.json";
 import zh from "./locales/zh.json";
+import th from "./locales/th.json";
 
 const STORAGE_KEY = "openworker.lang";
 
-export const SUPPORTED_LANGS = ["en", "zh"] as const;
+export const SUPPORTED_LANGS = ["en", "zh", "th"] as const;
 export type Lang = (typeof SUPPORTED_LANGS)[number];
 
 /** The user's explicit choice wins; otherwise follow the system locale. */
@@ -27,7 +28,8 @@ function resolveLang(): Lang {
     /* localStorage unavailable — fall through to system locale */
   }
   const nav = (typeof navigator !== "undefined" && navigator.language) || "";
-  return nav.toLowerCase().startsWith("zh") ? "zh" : "en";
+  const n = nav.toLowerCase();
+  return n.startsWith("zh") ? "zh" : n.startsWith("th") ? "th" : "en";
 }
 
 export async function initI18n() {
@@ -35,6 +37,7 @@ export async function initI18n() {
     resources: {
       en: { translation: en },
       zh: { translation: zh },
+      th: { translation: th },
     },
     lng: resolveLang(),
     fallbackLng: "en",
@@ -70,5 +73,5 @@ export function getStoredLanguage(): Lang | null {
 
 export function getCurrentLanguage(): Lang {
   const l = i18n.language;
-  return (l && l.startsWith("zh") ? "zh" : "en") as Lang;
+  return (l && l.startsWith("zh") ? "zh" : l && l.startsWith("th") ? "th" : "en") as Lang;
 }

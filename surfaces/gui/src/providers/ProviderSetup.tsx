@@ -53,6 +53,7 @@ export const KEY_HELP: Record<string, { url: string; label: string; labelKey?: s
   zai: { url: "https://z.ai/manage-apikey/apikey-list", label: "z.ai" },
   kimi: { url: "https://platform.moonshot.ai/console/api-keys", label: "platform.moonshot.ai" },
   deepseek: { url: "https://platform.deepseek.com/api_keys", label: "platform.deepseek.com" },
+  typhoon: { url: "https://playground.opentyphoon.ai/api-key", label: "playground.opentyphoon.ai" },
   mistral: { url: "https://console.mistral.ai/api-keys", label: "console.mistral.ai" },
   novita: { url: "https://novita.ai/settings/key-management", label: "novita.ai" },
   qwen: { url: "https://modelstudio.console.alibabacloud.com", label: "alibabacloud.com" },

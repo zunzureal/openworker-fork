@@ -785,6 +785,14 @@ DESCRIPTORS: list[ProviderDescriptor] = [
         env_key="DEEPSEEK_API_KEY",
     ),
     _compat(
+        "typhoon",
+        "Typhoon (SCB 10X)",
+        base_url="https://api.opentyphoon.ai/v1",
+        recommended_model="typhoon-v2.5-30b-a3b-instruct",
+        env_key="TYPHOON_API_KEY",
+        endpoint_help="Thai-first models from SCB 10X. Get a key at playground.opentyphoon.ai/api-key",
+    ),
+    _compat(
         "kimi",
         "Kimi (Moonshot AI)",
         base_url="https://api.moonshot.ai/v1",
